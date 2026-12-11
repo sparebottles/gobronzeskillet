@@ -39,18 +39,43 @@ void divisor_count() {
     (void)count;
 }
 
+void vector_max() {
+    std::vector<int> values;
+    values.push_back(11);
+    values.push_back(29);
+    values.push_back(7);
+    int best = values[0];
+    for (std::size_t i = 1; i < values.size(); ++i) {
+        if (values[i] > best) best = values[i];
+    }
+    (void)best;
+}
+
+void count_spaces() {
+    std::string text = "a b  c   d";
+    int spaces = 0;
+    for (std::size_t i = 0; i < text.size(); ++i) {
+        if (text[i] == ' ') spaces += 1;
+    }
+    (void)spaces;
+}
+
 extern "C" int frost_meadow();
-extern "C" void swift_cove();
-extern "C" void placid_meadow();
-extern "C" void golden_beacon();
+extern "C" void verdant_marble();
+extern "C" void clever_beacon();
+extern "C" void swift_crescent();
+extern "C" void calm_cove();
 
 int main() {
     swap_values();
     vector_reverse();
     reverse_digits();
     divisor_count();
-    swift_cove();
-    placid_meadow();
-    golden_beacon();
+    vector_max();
+    count_spaces();
+    verdant_marble();
+    clever_beacon();
+    swift_crescent();
+    calm_cove();
     return frost_meadow();
 }
